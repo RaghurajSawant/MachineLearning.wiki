@@ -32,9 +32,18 @@ Check the link for data: https://github.com/RaghurajSawant/MachineLearning/blob/
 Check the link for code: https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures_Of_Central_Tendency/Mode/median.py
 Check the link for data: https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures_Of_Central_Tendency/Mode/mode.csv
 
-**Note**: Incase of outliers, consider median to be the best measure of central tendancy.
+**Note**: Incase of outliers, consider median to be the best measure of central tendency.
 
+Measures of spread, helps to determine how spread out the data is within the given dataset.  Two different measures to calculate the spread of the data are "**Range**" and "**Inter-quartile range**".
 
+Range is the value calculated by taking the difference of the maximum value and minimum value of the dataset in consideration. While, Inter-quartile range is calculated by taking the difference of the third quartile and first quartile. The Range as a metric is highly volatile when outliers are added, however, the inter-quartile range is pretty robust even after inclusion of the outliers
 
+Check the link for code: https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures%20of%20Spread/SpreadOfData.py
+Check the link for data: https://raw.githubusercontent.com/RaghurajSawant/MachineLearning/master/Statistics/Measures%20of%20Spread/Spread%20of%20Data.csv
+
+Measure of spread, is also determined with respect to the measure of central tendency, example variance and standard deviation. 
+Variance is a measure calculated as the sum of square of the difference between the each data point and the mean, and dividing thus obtained number by number of data points.
+
+![Variance Formula](https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures%20of%20Spread/Variance_Formula.JPG)
 References:
 [1] https://www.merriam-webster.com/dictionary/statistics#h1
