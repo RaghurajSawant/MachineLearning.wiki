@@ -23,11 +23,16 @@ Check the link for data: https://github.com/RaghurajSawant/MachineLearning/blob/
 
 2. **Mean**, is the average value occurring across all data points. It is used on numerical data. Continuing on the same dataset, the mean can be obtained on the marks across all students to understand the average score for the classroom. The mean as a central tendency can be greatly influenced by the addition of new data points.
 
+Check the link for code: https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures_Of_Central_Tendency/Mode/mean.py
+Check the link for data: https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures_Of_Central_Tendency/Mode/mode.csv
+
 
 3. **Median**, is the central most data point for a sorted dataset. For a dataset with odd number of data points, the exact middle point of the sorted dataset is the median. In case of even number of data points, the average of the two most middle points in sorted dataset is considered as median. The median as measure of central tendency works on numerical data.
 
+Check the link for code: https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures_Of_Central_Tendency/Mode/median.py
+Check the link for data: https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures_Of_Central_Tendency/Mode/mode.csv
 
-
+**Note**: Incase of outliers, consider median to be the best measure of central tendancy.
 
 
 
