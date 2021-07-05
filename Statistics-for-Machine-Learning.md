@@ -18,27 +18,7 @@ Measures of Central Tendency, help to summarize the data using a single data poi
 
 1. **Mode**, is the most occurring data point. It is used primarily on string-data types (categorical data). As an example, we have a dataset containing the names of the students, overall marks, gender and subject they have chosen. Using 'Mode' as the measure of central tendency, we would like to determine the most commonly chosen subject amongst students. 
 
-`
-# Import the library
-import pandas as pd
-
-`
-
-
-`
-# Load the dataset and preview the first five rows
-data = pd.read_csv(r"D:\Raghuraj\Courses\Analytics Vidya\Applied ML\AppliedMLHandouts\Applied ML Handouts\Module 6_ Statistics for Data Science\Descriptive\mode.csv")
-data.head(5)
-
-`
-
-
-`
-# Use the mode function on the 'Subject' column of the dataset
-data["Subject"].mode()
-
-`
-
+Link: https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures_Of_Central_Tendency/Mode/mode.py
 
 
 
