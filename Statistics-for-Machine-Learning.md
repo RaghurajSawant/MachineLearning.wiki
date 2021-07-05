@@ -18,7 +18,13 @@ Measures of Central Tendency, help to summarize the data using a single data poi
 
 1. **Mode**, is the most occurring data point. It is used primarily on string-data types (categorical data). As an example, we have a dataset containing the names of the students, overall marks, gender and subject they have chosen. Using 'Mode' as the measure of central tendency, we would like to determine the most commonly chosen subject amongst students. 
 
-Link: https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures_Of_Central_Tendency/Mode/mode.py
+Check the link for code: https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures_Of_Central_Tendency/Mode/mode.py
+Check the link for data: https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures_Of_Central_Tendency/Mode/mode.csv
+
+2. **Mean**, is the average value occurring across all data points. It is used on numerical data. Continuing on the same dataset, the mean can be obtained on the marks across all students to understand the average score for the classroom. The mean as a central tendency can be greatly influenced by the addition of new data points.
+
+
+3. **Median**, is the central most data point for a sorted dataset. For a dataset with odd number of data points, the exact middle point of the sorted dataset is the median. In case of even number of data points, the average of the two most middle points in sorted dataset is considered as median. The median as measure of central tendency works on numerical data.
 
 
 
