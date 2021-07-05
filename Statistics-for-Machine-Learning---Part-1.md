@@ -47,5 +47,11 @@ Measure of spread, is also determined with respect to the measure of central ten
 Variance is a measure calculated as the sum of square of the difference between the each data point and the mean, and dividing thus obtained number by number of data points.
 
 ![Variance Formula](https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures%20of%20Spread/Variance_Formula.JPG)
+
+Check the link for code:https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures%20of%20Spread/Variance_Std_dev.py
+Check the link for data: https://raw.githubusercontent.com/RaghurajSawant/MachineLearning/master/Statistics/Measures%20of%20Spread/Spread%20of%20Data.csv
+
+Standard Deviation helps to understand the spread of the data on the same metric, while the variance measures the spread of the data on squared scale.
+
 References:
 [1] https://www.merriam-webster.com/dictionary/statistics#h1
