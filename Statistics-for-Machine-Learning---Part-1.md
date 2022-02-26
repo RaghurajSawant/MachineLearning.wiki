@@ -1,4 +1,4 @@
-# Contains the introduction and details of topics from Statistics that are used for Machine Learning
+# Topics from Statistics that are used for Machine Learning
 
 ## Definition:
 As per the definition from Merriam-Webster Dictionary, Statistics is, a branch of mathematics dealing with the collection, analysis, interpretation, and presentation of masses of numerical data. [1]
