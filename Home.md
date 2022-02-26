@@ -1,4 +1,4 @@
-# MachineLearning wiki! This is a repository to capture the understanding of various topics on Machine Learning 
+# MachineLearning wiki! 
 
 ## 1. Statistics for Machine Learning
 ## 2. Basics of Machine Learning and EDA
