@@ -1,4 +1,4 @@
-# Welcome to the MachineLearning wiki! This is a repository to capture the understanding of various topics on Machine Learning , including some of the prerequisites needed for Machine Learning.
+# MachineLearning wiki! This is a repository to capture the understanding of various topics on Machine Learning 
 
 ## 1. Statistics for Machine Learning
 ## 2. Basics of Machine Learning and EDA
