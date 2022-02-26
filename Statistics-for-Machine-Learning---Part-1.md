@@ -49,6 +49,7 @@ Variance is a measure calculated as the sum of square of the difference between 
 ![Variance Formula](https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures%20of%20Spread/Variance_Formula.JPG)
 
 Check the link for code:https://github.com/RaghurajSawant/MachineLearning/blob/master/Statistics/Measures%20of%20Spread/Variance_Std_dev.py
+
 Check the link for data: https://raw.githubusercontent.com/RaghurajSawant/MachineLearning/master/Statistics/Measures%20of%20Spread/Spread%20of%20Data.csv
 
 Standard Deviation helps to understand the spread of the data on the same metric, while the variance measures the spread of the data on squared scale.
